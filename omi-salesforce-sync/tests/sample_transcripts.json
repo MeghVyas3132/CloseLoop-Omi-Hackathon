@@ -1,0 +1,23 @@
+[
+  {
+    "session_id": "demo-discovery-001",
+    "created_at": "2026-02-15T14:30:00Z",
+    "transcript": "Rep: Hi Sarah, thanks for taking time. Sarah: I'm Marketing Manager at Northstar Labs. Manual reporting is killing our team, 8 to 10 hours weekly. Budget is around $15,000 and we want a decision in 2 months.",
+    "segments": [
+      {"speaker": "rep", "text": "Hi Sarah, thanks for taking time.", "timestamp": "2026-02-15T14:30:02Z"},
+      {"speaker": "customer", "text": "Manual reporting is taking 8 to 10 hours weekly.", "timestamp": "2026-02-15T14:30:19Z"}
+    ]
+  },
+  {
+    "session_id": "demo-enterprise-002",
+    "created_at": "2026-02-15T15:10:00Z",
+    "transcript": "I'm David Chen, VP of Sales at Apex Global. CRM adoption is low and data quality is poor. We can budget $250,000 and plan rollout in Q3. We are also evaluating Competitor X. Final decision includes CRO Maya Singh and IT Director Carlos Vega.",
+    "segments": []
+  },
+  {
+    "session_id": "demo-hotlead-003",
+    "created_at": "2026-02-15T16:00:00Z",
+    "transcript": "Priya here, founder at RapidLoop. Our current tool doesn't scale. Budget is about $30k and we need this ASAP within two weeks. Concern is migration risk, but if onboarding support is included we can sign quickly.",
+    "segments": []
+  }
+]

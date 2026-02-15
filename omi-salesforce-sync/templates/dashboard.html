@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OmiSync Chat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}" />
+  </head>
+  <body>
+    <main class="phone-shell">
+      <header class="topbar">
+        <h1>OmiSync</h1>
+        <p>Rep + Customer + AI</p>
+      </header>
+
+      <section id="chatMessages" class="chat-feed" aria-live="polite"></section>
+
+      <section class="status-row">
+        <span id="syncStatus" class="pill">Idle</span>
+        <span class="hint">Airtable only, no mock demo output</span>
+      </section>
+
+      <section class="composer">
+        <textarea id="transcriptInput" placeholder="Type or paste conversation transcript here..."></textarea>
+
+        <div class="actions">
+          <button id="micBtn" class="btn">Speak</button>
+          <button id="uploadBtn" class="btn">Upload PDF</button>
+          <button id="sendBtn" class="btn primary">Send</button>
+        </div>
+
+        <input id="pdfInput" type="file" accept="application/pdf" hidden />
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+  </body>
+</html>
